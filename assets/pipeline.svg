@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Research pipeline: plan, collect, extract, verify, graph, report, with replanning on gaps">
+  <rect width="1200" height="360" rx="18" fill="#0f172a"/>
+  <text x="48" y="58" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="700" fill="#f8fafc">Autonomous Research Analyst</text>
+  <text x="48" y="88" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#94a3b8">Fabricated claims are rejected, not published. Every published claim carries a verified citation.</text>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" text-anchor="middle">
+    <g><rect x="48" y="140" width="150" height="72" rx="12" fill="#1e3a5f"/><text x="123" y="172" fill="#e2e8f0">Planner</text><text x="123" y="194" font-size="12" font-weight="400" fill="#93c5fd">4 aspects</text></g>
+    <g><rect x="238" y="140" width="150" height="72" rx="12" fill="#1e3a5f"/><text x="313" y="172" fill="#e2e8f0">Collector</text><text x="313" y="194" font-size="12" font-weight="400" fill="#93c5fd">credibility-ranked</text></g>
+    <g><rect x="428" y="140" width="150" height="72" rx="12" fill="#1e3a5f"/><text x="503" y="172" fill="#e2e8f0">Claims</text><text x="503" y="194" font-size="12" font-weight="400" fill="#93c5fd">extract + dedupe</text></g>
+    <g><rect x="618" y="140" width="170" height="72" rx="12" fill="#7f1d1d"/><text x="703" y="172" fill="#fee2e2">Verify gate</text><text x="703" y="194" font-size="12" font-weight="400" fill="#fca5a5">support + exact numbers</text></g>
+    <g><rect x="828" y="140" width="150" height="72" rx="12" fill="#14532d"/><text x="903" y="172" fill="#dcfce7">Claim graph</text><text x="903" y="194" font-size="12" font-weight="400" fill="#86efac">contradictions</text></g>
+    <g><rect x="1002" y="140" width="150" height="72" rx="12" fill="#14532d"/><text x="1077" y="172" fill="#dcfce7">Report</text><text x="1077" y="194" font-size="12" font-weight="400" fill="#86efac">JSON + Markdown</text></g>
+  </g>
+  <g stroke="#38bdf8" stroke-width="3" fill="none" marker-end="url(#arrow)">
+    <path d="M198 176 H232"/><path d="M388 176 H422"/><path d="M578 176 H612"/>
+    <path d="M788 176 H822"/><path d="M978 176 H996"/>
+  </g>
+  <defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0 0 L7 3 L0 6 Z" fill="#38bdf8"/></marker></defs>
+  <path d="M903 212 V272 H123 V218" stroke="#f59e0b" stroke-width="2.5" stroke-dasharray="7 6" fill="none"/>
+  <text x="513" y="296" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#fbbf24" text-anchor="middle">gaps / contradictions / low credibility → replan (bounded)</text>
+  <text x="703" y="238" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#f87171" text-anchor="middle">unsupported → rejected</text>
+</svg>
