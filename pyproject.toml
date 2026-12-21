@@ -1,0 +1,19 @@
+[build-system]
+requires=["setuptools>=68"]
+build-backend="setuptools.build_meta"
+[project]
+name="autonomous-research-analyst"
+version="1.0.0"
+description="Research analyst with planner/replanning, source credibility, claim graph, contradiction detection and a hard citation-verification gate"
+readme="README.md"
+keywords=["research-agent","citation-verification","claim-graph","rag","fastapi"]
+requires-python=">=3.11"
+license={text="MIT"}
+authors=[{name="Rishi Jaishankar Jayapriya"}]
+dependencies=[]
+[project.optional-dependencies]
+api=["fastapi>=0.110","uvicorn>=0.29","pydantic>=2.6"]
+[project.scripts]
+research-analyst="research_analyst.cli:main"
+[tool.setuptools.packages.find]
+where=["src"]
